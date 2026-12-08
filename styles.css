@@ -294,6 +294,101 @@ h3 {
   border-radius: 4px;
 }
 
+/* The example's switch between a U.S. and a Canadian letter: two radio buttons drawn as one control, no script.
+   A browser without :has() can't hide either example, so it gets no switch and shows both, one after the other. */
+
+.switch {
+  display: none;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  padding: 0.25rem;
+  margin: 0 0 1.25rem;
+  background: var(--surface);
+}
+
+@supports selector(:has(*)) {
+  .switch {
+    display: inline-flex;
+  }
+}
+
+.switch input {
+  position: absolute;
+  opacity: 0;
+  width: 1px;
+  height: 1px;
+}
+
+.switch label {
+  padding: 0.45rem 1rem;
+  border-radius: 999px;
+  font-weight: 600;
+  font-size: 0.95rem;
+  cursor: pointer;
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+}
+
+.switch input:checked + label {
+  background: var(--teal);
+  color: var(--on-teal);
+}
+
+.switch input:focus-visible + label {
+  outline: 3px solid var(--focus);
+  outline-offset: 2px;
+}
+
+.example + .example {
+  margin-top: 2rem;
+}
+
+.example-switch:has(#example-us:checked) #example-ca-panel,
+.example-switch:has(#example-ca:checked) #example-us-panel {
+  display: none;
+}
+
+.example-switch:has(.switch) .example + .example {
+  margin-top: 0;
+}
+
+/* Screenshots of the app */
+
+.screens {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 1rem;
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.screens figure {
+  margin: 0;
+}
+
+.screens img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  background: #fafafa;
+}
+
+.screens figcaption {
+  font-size: 0.95rem;
+  color: var(--text-muted);
+  margin-top: 0.5rem;
+}
+
+@media (max-width: 40rem) {
+  .screens {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
 @media (max-width: 40rem) {
   .example {
     grid-template-columns: 1fr;

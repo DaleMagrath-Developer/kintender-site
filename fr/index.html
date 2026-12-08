@@ -27,7 +27,7 @@
     <div class="wrap">
       <section class="hero" aria-labelledby="hero-title">
         <h1 id="hero-title">La gestion des soins de votre parent, tout sur votre cellulaire</h1>
-        <p class="lead">Kintender lit les lettres, les factures et les ordonnances, les explique en langage simple et les transforme en liste de tâches. L’application ne transmet jamais les renseignements de votre parent par Internet.</p>
+        <p class="lead">Kintender lit les lettres, les factures et les ordonnances de votre parent, les explique en langage simple et les transforme en liste de tâches. L’application ne transmet jamais les renseignements de votre parent par Internet.</p>
         <div class="cta-row">
           <a class="button" href="#join">Inscrivez-vous sur la liste d’attente</a>
           <span class="badge">En français et en anglais</span>
@@ -37,31 +37,96 @@
 
       <section aria-labelledby="example-title">
         <h2 id="example-title">D’une lettre déroutante à une réponse claire</h2>
-        <div class="example">
-          <figure class="example-before">
-            <figcaption>La lettre</figcaption>
-            <div class="letter">
-              <p class="letter-head">EXPLICATION DES PRESTATIONS · CE N’EST PAS UNE FACTURE</p>
-              <p>N° de réclamation 4471-0932 · Date du service 2027-03-02 · Fournisseur : Riverside Imaging</p>
-              <p>Montant facturé 1 240,00 $ · Rabais du régime 812,50 $ · Montant payé par le régime 427,50 $ · Franchise appliquée 0,00 $ · Coassurance 0,00 $ · <strong>Part du patient 0,00 $</strong></p>
-              <p>Si vous n’êtes pas d’accord avec cette décision, vous pouvez demander une révision dans les 60 jours suivant la date de cet avis (2027-03-15) en communiquant avec le Service aux membres au 1-800-555-0142 (ATS 711).</p>
-            </div>
-          </figure>
-          <span class="example-arrow" aria-hidden="true">→</span>
-          <figure class="example-after">
-            <figcaption>Ce que montre Kintender</figcaption>
-            <div class="phone-card">
-              <p class="said">Ceci n’est pas une facture. Le régime a payé l’examen du 2 mars, donc <strong>vous ne devez rien</strong>. Si vous n’êtes pas d’accord, vous pouvez demander une révision d’ici le 14 mai.</p>
-              <ul class="found">
-                <li><span>Vous devez</span> 0,00 $</li>
-                <li><span>Révision d’ici le</span> 14 mai 2027</li>
-                <li><span>Téléphone</span> 1-800-555-0142</li>
-              </ul>
-              <p class="task"><span class="box" aria-hidden="true"></span><span class="visually-hidden">Tâche suggérée : </span>Appelez d’ici le 14 mai si vous n’êtes pas d’accord</p>
-            </div>
-          </figure>
+        <div class="example-switch">
+          <fieldset class="switch">
+            <legend class="visually-hidden">Afficher un exemple</legend>
+            <input type="radio" name="example-country" id="example-ca" value="ca" checked>
+            <label for="example-ca">Exemple canadien</label>
+            <input type="radio" name="example-country" id="example-us" value="us">
+            <label for="example-us">Exemple américain</label>
+          </fieldset>
+          <div class="example" id="example-ca-panel">
+            <figure class="example-before">
+              <figcaption>La lettre</figcaption>
+              <div class="letter">
+                <p class="letter-head">RELEVÉ DE DEMANDE DE RÈGLEMENT · ASSURANCE SOINS DE SANTÉ COMPLÉMENTAIRE</p>
+                <p>N° de demande 88-20417 · Date du service 2027-03-02 · Fournisseur : Physiothérapie Lakeshore</p>
+                <p>Montant demandé 95,00 $ · Montant admissible 95,00 $ · Remboursé à 80 % 76,00 $ · Maximum restant cette année en physiothérapie 424,00 $ · <strong>Votre part 19,00 $</strong></p>
+                <p>Un paiement de 76,00 $ a été déposé dans le compte du participant. Si vous n’êtes pas d’accord avec cette évaluation, vous pouvez demander une révision dans les 90 jours suivant la date de ce relevé (2027-03-15) en composant le 1-800-555-0177.</p>
+              </div>
+            </figure>
+            <span class="example-arrow" aria-hidden="true">→</span>
+            <figure class="example-after">
+              <figcaption>Ce que montre Kintender</figcaption>
+              <div class="phone-card">
+                <p class="said">Le régime a remboursé 76 $ sur la séance de physiothérapie de 95 $ du 2 mars, dans le compte bancaire de votre parent, donc <strong>la part de votre parent est de 19 $</strong>. Il reste 424 $ pour la physiothérapie cette année. Si vous n’êtes pas d’accord, vous pouvez demander une révision d’ici le 13 juin.</p>
+                <ul class="found">
+                  <li><span>Part de votre parent</span> 19,00 $</li>
+                  <li><span>Reste cette année</span> 424,00 $</li>
+                  <li><span>Révision d’ici le</span> 13 juin 2027</li>
+                  <li><span>Téléphone</span> 1-800-555-0177</li>
+                </ul>
+                <p class="task"><span class="box" aria-hidden="true"></span><span class="visually-hidden">Tâche suggérée : </span>Appelez d’ici le 13 juin si vous n’êtes pas d’accord</p>
+              </div>
+            </figure>
+          </div>
+          <div class="example" id="example-us-panel">
+            <figure class="example-before">
+              <figcaption>La lettre</figcaption>
+              <div class="letter">
+                <p class="letter-head">EXPLICATION DES PRESTATIONS · CE N’EST PAS UNE FACTURE</p>
+                <p>N° de réclamation 4471-0932 · Date du service 2027-03-02 · Fournisseur : Riverside Imaging</p>
+                <p>Montant facturé 1 240,00 $ · Rabais du régime 812,50 $ · Montant payé par le régime 427,50 $ · Franchise appliquée 0,00 $ · Coassurance 0,00 $ · <strong>Part du patient 0,00 $</strong></p>
+                <p>Si vous n’êtes pas d’accord avec cette décision, vous pouvez demander une révision dans les 60 jours suivant la date de cet avis (2027-03-15) en communiquant avec le Service aux membres au 1-800-555-0142 (ATS 711).</p>
+              </div>
+            </figure>
+            <span class="example-arrow" aria-hidden="true">→</span>
+            <figure class="example-after">
+              <figcaption>Ce que montre Kintender</figcaption>
+              <div class="phone-card">
+                <p class="said">Ceci n’est pas une facture. Le régime a payé l’examen du 2 mars, donc <strong>vous ne devez rien</strong>. Si vous n’êtes pas d’accord, vous pouvez demander une révision d’ici le 14 mai.</p>
+                <ul class="found">
+                  <li><span>Vous devez</span> 0,00 $</li>
+                  <li><span>Révision d’ici le</span> 14 mai 2027</li>
+                  <li><span>Téléphone</span> 1-800-555-0142</li>
+                </ul>
+                <p class="task"><span class="box" aria-hidden="true"></span><span class="visually-hidden">Tâche suggérée : </span>Appelez d’ici le 14 mai si vous n’êtes pas d’accord</p>
+              </div>
+            </figure>
+          </div>
         </div>
         <p class="small">Exemple : dans l’application, l’explication apparaît toujours à côté de la photo de l’original, ce qui vous permet de la vérifier.</p>
+      </section>
+
+      <section aria-labelledby="screens-title">
+        <h2 id="screens-title">Un aperçu de l’application</h2>
+        <ul class="screens">
+          <li>
+            <figure>
+              <img src="../images/fr-document-photo.webp" width="480" height="969" loading="lazy" alt="L’écran d’un document : la photo d’une explication des prestations d’un régime de santé, avec un rappel de toujours vérifier l’original.">
+              <figcaption>La photo de l’original, toujours là pour vérifier</figcaption>
+            </figure>
+          </li>
+          <li>
+            <figure>
+              <img src="../images/fr-document-summary.webp" width="480" height="969" loading="lazy" alt="Le même document, plus bas : un résumé en langage simple qui dit que ce n’est pas une facture et que vous ne devez rien, puis les dates, les montants et le numéro de téléphone qui s’y trouvent.">
+              <figcaption>Ce qu’il dit, avec ses dates, ses montants et ses numéros de téléphone</figcaption>
+            </figure>
+          </li>
+          <li>
+            <figure>
+              <img src="../images/fr-visit-summary.webp" width="480" height="969" loading="lazy" alt="Le résumé d’un rendez-vous enregistré : ce qui a été abordé, un changement de médicament et les prochaines étapes, comme une prise de sang dans deux semaines.">
+              <figcaption>Après un rendez-vous : un résumé de l’enregistrement</figcaption>
+            </figure>
+          </li>
+          <li>
+            <figure>
+              <img src="../images/fr-emergency-card.webp" width="480" height="969" loading="lazy" alt="La fiche d’urgence : les allergies et leurs réactions, puis les problèmes de santé.">
+              <figcaption>La fiche d’urgence, sur un seul écran</figcaption>
+            </figure>
+          </li>
+        </ul>
+        <p class="small">Écrans de l’application Android, avec une famille fictive; les résumés qu’on y voit sont des textes d’exemple, et non ceux de l’IA du cellulaire. L’application iPhone a l’apparence propre à l’iPhone.</p>
       </section>
 
       <section aria-labelledby="pains-title">
@@ -112,9 +177,9 @@
           <ul class="checks">
             <li>Pas besoin de créer un compte : l’application ne dispose d’aucun serveur Kintender vers lequel envoyer quoi que ce soit.</li>
             <li>L’IA qui lit les documents fonctionne sur votre cellulaire, et non sur un serveur.</li>
-            <li>C’est vous qui effectuez la sauvegarde : un fichier que vous conservez où bon vous semble.</li>
+            <li>C’est vous qui effectuez la sauvegarde : un fichier, protégé par un mot de passe, que vous conservez où bon vous semble.</li>
           </ul>
-          <p class="small">Sur les cellulaires récents, les explications proviennent de l’IA intégrée au cellulaire (Apple Intelligence ou Gemini Nano). Les autres cellulaires bénéficient d’une version simplifiée qui identifie tout de même les dates, les montants et les numéros de téléphone.</p>
+          <p class="small">Sur les cellulaires récents (iPhone 15 Pro ou plus récent, et cellulaires Android récents comme le Pixel 9 Pro), les explications proviennent de l’IA intégrée au cellulaire (Apple Intelligence ou Gemini Nano). Les autres cellulaires bénéficient d’une version simplifiée qui identifie tout de même les dates, les montants et les numéros de téléphone.</p>
         </div>
       </section>
 
@@ -130,7 +195,7 @@
             <h3>Gratuit</h3>
             <p class="price">0 $</p>
             <ul>
-              <li>Un parent</li>
+              <li>Une personne</li>
               <li>Médicaments, médecins, assurance et documents</li>
               <li>Fiche d’urgence</li>
               <li>Tâches et rappels</li>
@@ -143,6 +208,7 @@
             <p class="price">10,99 $ CA par mois ou 79,99 $ CA par année<br>7,99 $ US par mois ou 59,99 $ US par année</p>
             <ul>
               <li>Tout ce qui est inclus dans la version gratuite</li>
+              <li>Jusqu’à 8 personnes : vos deux parents, vos beaux-parents, vous-même</li>
               <li>Numérisations illimitées</li>
               <li>Enregistrements et résumés de rendez-vous</li>
               <li>Mises à jour hebdomadaires pour la famille</li>
