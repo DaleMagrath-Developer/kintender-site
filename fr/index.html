@@ -100,33 +100,74 @@
 
       <section aria-labelledby="screens-title">
         <h2 id="screens-title">Un aperçu de l’application</h2>
-        <ul class="screens">
-          <li>
-            <figure>
-              <img src="../images/fr-document-photo.webp" width="480" height="969" loading="lazy" alt="L’écran d’un document : la photo d’une explication des prestations d’un régime de santé, avec un rappel de toujours vérifier l’original.">
-              <figcaption>La photo de l’original, toujours là pour vérifier</figcaption>
-            </figure>
-          </li>
-          <li>
-            <figure>
-              <img src="../images/fr-document-summary.webp" width="480" height="969" loading="lazy" alt="Le même document, plus bas : un résumé en langage simple qui dit que ce n’est pas une facture et que vous ne devez rien, puis les dates, les montants et le numéro de téléphone qui s’y trouvent.">
-              <figcaption>Ce qu’il dit, avec ses dates, ses montants et ses numéros de téléphone</figcaption>
-            </figure>
-          </li>
-          <li>
-            <figure>
-              <img src="../images/fr-visit-summary.webp" width="480" height="969" loading="lazy" alt="Le résumé d’un rendez-vous enregistré : ce qui a été abordé, un changement de médicament et les prochaines étapes, comme une prise de sang dans deux semaines.">
-              <figcaption>Après un rendez-vous : un résumé de l’enregistrement</figcaption>
-            </figure>
-          </li>
-          <li>
-            <figure>
-              <img src="../images/fr-emergency-card.webp" width="480" height="969" loading="lazy" alt="La fiche d’urgence : les allergies et leurs réactions, puis les problèmes de santé.">
-              <figcaption>La fiche d’urgence, sur un seul écran</figcaption>
-            </figure>
-          </li>
-        </ul>
-        <p class="small">Écrans de l’application Android, avec une famille fictive; les résumés qu’on y voit sont des textes d’exemple, et non ceux de l’IA du cellulaire. L’application iPhone a l’apparence propre à l’iPhone.</p>
+        <div class="screens-switch">
+          <fieldset class="switch">
+            <legend class="visually-hidden">Afficher les écrans</legend>
+            <input type="radio" name="screens-phone" id="screens-ios" value="ios" checked>
+            <label for="screens-ios">iPhone</label>
+            <input type="radio" name="screens-phone" id="screens-android" value="android">
+            <label for="screens-android">Android</label>
+          </fieldset>
+          <div class="screens-panel" id="screens-ios-panel">
+            <p class="screens-label">iPhone</p>
+            <ul class="screens">
+              <li>
+                <figure>
+                  <img src="../images/fr-iphone-document-photo.webp" width="480" height="969" loading="lazy" alt="Sur l’iPhone, l’écran d’un document : la photo d’une explication des prestations d’un régime de santé, avec un rappel de toujours vérifier l’original.">
+                  <figcaption>La photo de l’original, toujours là pour vérifier</figcaption>
+                </figure>
+              </li>
+              <li>
+                <figure>
+                  <img src="../images/fr-iphone-document-summary.webp" width="480" height="969" loading="lazy" alt="Sur l’iPhone, le même document, plus bas : un résumé en langage simple qui dit que ce n’est pas une facture et que vous ne devez rien, puis les dates, les montants et le numéro de téléphone qui s’y trouvent.">
+                  <figcaption>Ce qu’il dit, avec ses dates, ses montants et ses numéros de téléphone</figcaption>
+                </figure>
+              </li>
+              <li>
+                <figure>
+                  <img src="../images/fr-iphone-visit-summary.webp" width="480" height="969" loading="lazy" alt="Sur l’iPhone, le résumé d’un rendez-vous enregistré : ce qui a été abordé, un changement de médicament et les prochaines étapes, comme une prise de sang dans deux semaines.">
+                  <figcaption>Après un rendez-vous : un résumé de l’enregistrement</figcaption>
+                </figure>
+              </li>
+              <li>
+                <figure>
+                  <img src="../images/fr-iphone-emergency-card.webp" width="480" height="969" loading="lazy" alt="Sur l’iPhone, la fiche d’urgence : les allergies et leurs réactions, puis les problèmes de santé.">
+                  <figcaption>La fiche d’urgence, sur un seul écran</figcaption>
+                </figure>
+              </li>
+            </ul>
+          </div>
+          <div class="screens-panel" id="screens-android-panel">
+            <p class="screens-label">Android</p>
+            <ul class="screens">
+              <li>
+                <figure>
+                  <img src="../images/fr-document-photo.webp" width="480" height="969" loading="lazy" alt="Sur Android, l’écran d’un document : la photo d’une explication des prestations d’un régime de santé, avec un rappel de toujours vérifier l’original.">
+                  <figcaption>La photo de l’original, toujours là pour vérifier</figcaption>
+                </figure>
+              </li>
+              <li>
+                <figure>
+                  <img src="../images/fr-document-summary.webp" width="480" height="969" loading="lazy" alt="Sur Android, le même document, plus bas : un résumé en langage simple qui dit que ce n’est pas une facture et que vous ne devez rien, puis les dates, les montants et le numéro de téléphone qui s’y trouvent.">
+                  <figcaption>Ce qu’il dit, avec ses dates, ses montants et ses numéros de téléphone</figcaption>
+                </figure>
+              </li>
+              <li>
+                <figure>
+                  <img src="../images/fr-visit-summary.webp" width="480" height="969" loading="lazy" alt="Sur Android, le résumé d’un rendez-vous enregistré : ce qui a été abordé, un changement de médicament et les prochaines étapes, comme une prise de sang dans deux semaines.">
+                  <figcaption>Après un rendez-vous : un résumé de l’enregistrement</figcaption>
+                </figure>
+              </li>
+              <li>
+                <figure>
+                  <img src="../images/fr-emergency-card.webp" width="480" height="969" loading="lazy" alt="Sur Android, la fiche d’urgence : les allergies et leurs réactions, puis les problèmes de santé.">
+                  <figcaption>La fiche d’urgence, sur un seul écran</figcaption>
+                </figure>
+              </li>
+            </ul>
+          </div>
+        </div>
+        <p class="small">Écrans des applications Android et iPhone, avec une famille fictive; les résumés qu’on y voit sont des textes d’exemple, et non ceux de l’IA du cellulaire. Chacune ressemble à une application conçue pour son téléphone.</p>
       </section>
 
       <section aria-labelledby="pains-title">

@@ -100,33 +100,74 @@
 
       <section aria-labelledby="screens-title">
         <h2 id="screens-title">A look at the app</h2>
-        <ul class="screens">
-          <li>
-            <figure>
-              <img src="images/en-document-photo.webp" width="480" height="969" loading="lazy" alt="A document's screen: the photo of an explanation of benefits from a health plan, with a reminder to always check the original.">
-              <figcaption>The photo of the original, always there to check</figcaption>
-            </figure>
-          </li>
-          <li>
-            <figure>
-              <img src="images/en-document-summary.webp" width="480" height="969" loading="lazy" alt="The same document, further down: a plain-language summary saying it isn't a bill and you owe $0, then the dates, amounts and phone number found in it.">
-              <figcaption>What it says, with its dates, amounts and phone numbers</figcaption>
-            </figure>
-          </li>
-          <li>
-            <figure>
-              <img src="images/en-visit-summary.webp" width="480" height="969" loading="lazy" alt="A recorded visit's summary: what was discussed, a medication change, and next steps such as a blood test in two weeks.">
-              <figcaption>After a visit: a summary of the recording</figcaption>
-            </figure>
-          </li>
-          <li>
-            <figure>
-              <img src="images/en-emergency-card.webp" width="480" height="969" loading="lazy" alt="The emergency card: allergies with their reactions, then health conditions.">
-              <figcaption>The emergency card, on one screen</figcaption>
-            </figure>
-          </li>
-        </ul>
-        <p class="small">Screens from the Android app, with a made-up family; the summaries in them are sample text, not the phone's AI. The iPhone app has the iPhone's own look.</p>
+        <div class="screens-switch">
+          <fieldset class="switch">
+            <legend class="visually-hidden">Show the screens from</legend>
+            <input type="radio" name="screens-phone" id="screens-ios" value="ios" checked>
+            <label for="screens-ios">iPhone</label>
+            <input type="radio" name="screens-phone" id="screens-android" value="android">
+            <label for="screens-android">Android</label>
+          </fieldset>
+          <div class="screens-panel" id="screens-ios-panel">
+            <p class="screens-label">iPhone</p>
+            <ul class="screens">
+              <li>
+                <figure>
+                  <img src="images/en-iphone-document-photo.webp" width="480" height="969" loading="lazy" alt="On the iPhone, a document's screen: the photo of an explanation of benefits from a health plan, with a reminder to always check the original.">
+                  <figcaption>The photo of the original, always there to check</figcaption>
+                </figure>
+              </li>
+              <li>
+                <figure>
+                  <img src="images/en-iphone-document-summary.webp" width="480" height="969" loading="lazy" alt="On the iPhone, the same document, further down: a plain-language summary saying it isn't a bill and you owe $0, then the dates, amounts and phone number found in it.">
+                  <figcaption>What it says, with its dates, amounts and phone numbers</figcaption>
+                </figure>
+              </li>
+              <li>
+                <figure>
+                  <img src="images/en-iphone-visit-summary.webp" width="480" height="969" loading="lazy" alt="On the iPhone, a recorded visit's summary: what was discussed, a medication change, and next steps such as a blood test in two weeks.">
+                  <figcaption>After a visit: a summary of the recording</figcaption>
+                </figure>
+              </li>
+              <li>
+                <figure>
+                  <img src="images/en-iphone-emergency-card.webp" width="480" height="969" loading="lazy" alt="On the iPhone, the emergency card: allergies with their reactions, then health conditions.">
+                  <figcaption>The emergency card, on one screen</figcaption>
+                </figure>
+              </li>
+            </ul>
+          </div>
+          <div class="screens-panel" id="screens-android-panel">
+            <p class="screens-label">Android</p>
+            <ul class="screens">
+              <li>
+                <figure>
+                  <img src="images/en-document-photo.webp" width="480" height="969" loading="lazy" alt="On Android, a document's screen: the photo of an explanation of benefits from a health plan, with a reminder to always check the original.">
+                  <figcaption>The photo of the original, always there to check</figcaption>
+                </figure>
+              </li>
+              <li>
+                <figure>
+                  <img src="images/en-document-summary.webp" width="480" height="969" loading="lazy" alt="On Android, the same document, further down: a plain-language summary saying it isn't a bill and you owe $0, then the dates, amounts and phone number found in it.">
+                  <figcaption>What it says, with its dates, amounts and phone numbers</figcaption>
+                </figure>
+              </li>
+              <li>
+                <figure>
+                  <img src="images/en-visit-summary.webp" width="480" height="969" loading="lazy" alt="On Android, a recorded visit's summary: what was discussed, a medication change, and next steps such as a blood test in two weeks.">
+                  <figcaption>After a visit: a summary of the recording</figcaption>
+                </figure>
+              </li>
+              <li>
+                <figure>
+                  <img src="images/en-emergency-card.webp" width="480" height="969" loading="lazy" alt="On Android, the emergency card: allergies with their reactions, then health conditions.">
+                  <figcaption>The emergency card, on one screen</figcaption>
+                </figure>
+              </li>
+            </ul>
+          </div>
+        </div>
+        <p class="small">Screens from the Android and iPhone apps, with a made-up family; the summaries in them are sample text, not the phone's AI. Each looks like an app made for its phone.</p>
       </section>
 
       <section aria-labelledby="pains-title">

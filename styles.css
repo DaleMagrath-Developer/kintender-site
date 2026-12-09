@@ -355,6 +355,24 @@ h3 {
 
 /* Screenshots of the app */
 
+/* The screenshots' switch between the iPhone and Android apps, as the example's: without :has(), both show, each under
+   its phone's name */
+
+.screens-switch:has(#screens-ios:checked) #screens-android-panel,
+.screens-switch:has(#screens-android:checked) #screens-ios-panel,
+.screens-switch:has(.switch) .screens-label {
+  display: none;
+}
+
+.screens-switch .switch {
+  margin-bottom: 1rem;
+}
+
+.screens-label {
+  font-weight: 600;
+  margin: 1rem 0 0.5rem;
+}
+
 .screens {
   list-style: none;
   padding: 0;
