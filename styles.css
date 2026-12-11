@@ -395,6 +395,15 @@ h3 {
   background: #fafafa;
 }
 
+.promo {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  background: #004f51;
+}
+
 .screens figcaption {
   font-size: 0.95rem;
   color: var(--text-muted);
